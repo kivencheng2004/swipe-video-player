@@ -1,0 +1,28 @@
+{
+  "name": "douyin-player",
+  "version": "1.0.0",
+  "description": "抖音风格的本地视频播放器",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": ["video", "player", "douyin"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.douyin.player",
+    "productName": "抖音播放器",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": ["dir"],
+      "sign": null
+    }
+  }
+}

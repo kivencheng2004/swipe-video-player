@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>抖音播放器</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="titlebar">
+    <span class="title">抖音播放器</span>
+    <div class="window-controls">
+      <button class="control-btn" id="minimize">─</button>
+      <button class="control-btn" id="maximize">□</button>
+      <button class="control-btn close-btn" id="close">×</button>
+    </div>
+  </div>
+
+  <div class="container" id="container">
+    <div class="welcome-screen" id="welcome">
+      <h1>🎬 抖音播放器</h1>
+      <p>选择视频文件夹或视频文件开始播放</p>
+      <div class="btn-group">
+        <button class="btn primary" id="selectFolder">选择文件夹</button>
+        <button class="btn" id="selectFiles">选择文件</button>
+      </div>
+    </div>
+
+    <div class="video-container hidden" id="videoContainer">
+      <video id="videoPlayer" playsinline></video>
+      
+      <div class="video-overlay" id="overlay">
+        <div class="video-info">
+          <div class="video-title" id="videoTitle">视频标题</div>
+          <div class="video-index" id="videoIndex">1 / 10</div>
+        </div>
+        
+        <div class="controls">
+          <button class="control-icon" id="prevBtn">▲</button>
+          <button class="control-icon play-btn" id="playBtn">▶</button>
+          <button class="control-icon" id="nextBtn">▼</button>
+        </div>
+        
+        <div class="progress-container" id="progressContainer">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+      
+      <div class="swipe-hint" id="swipeHint">
+        <span>上下滑动切换视频</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
